@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m Santhosh (Santhu)<br><br>🔭 I’m currently working on web and mobile development projects<br><br>💻 I’m a Full-Stack Developer with 1.5+ years of experience<br><br>🌱 I’m currently learning Data Science, AI, and new technologies<br><br>🤝 I’m looking to collaborate on open-source and real-world projects<br><br>🆘 I’m looking for help with advanced system design and scaling<br><br>💬 Ask me about React Native, backend APIs, SQL, and automation<br><br>⚡ Fun fact: I enjoy learning and building every day
+👋 Hi, I’m Santhosh (Santhu)<br>🔭 I’m currently working on web and mobile development projects<br>💻 I’m a Full-Stack Developer with 1.5+ years of experience<br>🌱 I’m currently learning Data Science, AI, and new technologies<br>🤝 I’m looking to collaborate on open-source and real-world projects<br>🆘 I’m looking for help with advanced system design and scaling<br>💬 Ask me about React Native, backend APIs, SQL, and automation<br>⚡ Fun fact: I enjoy learning and building every day
 
 
 ## 🌐 Socials:
